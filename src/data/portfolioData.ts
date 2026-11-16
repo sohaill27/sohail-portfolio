@@ -7,8 +7,8 @@
  * PLACEHOLDER LINKS: Clearly flagged with `isPlaceholder: true`
  */
 
-export const RESUME_VIEW_URL = "";
-export const RESUME_DOWNLOAD_URL = "https://drive.google.com/uc?export=download&id=1veS17CpJtn7bgjv5OcjNV9aP46IWIDIg";
+export const RESUME_VIEW_URL = "/Sohail_Bagwan_Resume.pdf";
+export const RESUME_DOWNLOAD_URL = "/Sohail_Bagwan_Resume.pdf";
 
 export const LINKEDIN_URL = "https://www.linkedin.com/in/sohail-bagwan2704";
 export const GITHUB_URL = "https://github.com/sohaill27";
@@ -385,6 +385,104 @@ export const portfolioData: PortfolioData = {
     description: "Applied threat intelligence pipelines, offensive security lab topologies, and SOC log correlation engines.",
     items: [
       {
+        id: "python-soc-log-analyzer",
+        title: "Python-Based SOC Log Analyzer & Brute-Force Attack Detection System",
+        subTag: "PYTHON // LOG-ANALYSIS",
+        badge: "Brute-Force Detection",
+        badgeColor: "primary",
+        description: "A Python tool that parses authentication logs, counts failed login attempts per source IP, and flags suspicious IP addresses using configurable failed-attempt thresholds.",
+        tags: [
+          { name: "Python", highlight: "primary" },
+          { name: "Log Analysis", highlight: "secondary" },
+          { name: "Brute-Force Detection", highlight: "primary" },
+          { name: "SOC", highlight: "default" }
+        ],
+        primaryButtonLabel: "View SOC Project Details",
+        primaryButtonAction: "modal",
+        modalContent: {
+          overview: "A SOC-style analysis tool that reads authentication logs and surfaces suspicious login activity, helping an analyst quickly identify likely brute-force attempts instead of scanning raw logs by hand.",
+          architectureDetails: [
+            "Log Parsing: Reads authentication log entries and extracts the fields needed for analysis, such as outcome and source IP address.",
+            "Failed-Login Counting: Counts failed login attempts and tracks unique source IP addresses.",
+            "Threshold-Based Detection: Flags an IP as suspicious when its failed attempts cross a defined threshold."
+          ],
+          methodology: [
+            "Built iteratively in Python, starting with log parsing and extending to detection logic.",
+            "Used conditional logic and counters to separate normal failed logins from brute-force patterns."
+          ],
+          securityControls: [
+            "Detection of repeated failed logins from a single source IP",
+            "Identification of suspicious IPs for analyst review or blocking"
+          ],
+          outcomes: [
+            "Working brute-force detection workflow built in Python",
+            "Hands-on practice in log parsing and security event analysis"
+          ]
+        },
+        githubUrl: "https://github.com/sohaill27/Python-SOC-Log-Analyzer",
+        isGithubPlaceholder: false,
+        repoComingSoon: false,
+        telemetry: {
+          type: "soc",
+          headerText: "AUTH LOG ANALYSIS",
+          modelOrSubnet: "PYTHON // THRESHOLD RULES",
+          items: [
+            { label: "Failed Login Counting", value: "PER SOURCE IP", statusType: "primary" },
+            { label: "Unique IP Tracking", value: "ENABLED", statusType: "secondary" },
+            { label: "Suspicious IP Flagging", value: "THRESHOLD-BASED", statusType: "primary" }
+          ]
+        }
+      },
+      {
+        id: "azure-soc-home-lab",
+        title: "Azure SOC Home Lab",
+        subTag: "AZURE // SECURITY-MONITORING",
+        badge: "Cloud SIEM Practice",
+        badgeColor: "secondary",
+        description: "A Windows virtual machine in Microsoft Azure used to practise security monitoring: Windows Security Event Logs collected in a Log Analytics Workspace and examined with KQL queries.",
+        tags: [
+          { name: "Microsoft Azure", highlight: "secondary" },
+          { name: "Log Analytics", highlight: "primary" },
+          { name: "KQL", highlight: "primary" },
+          { name: "Windows Event Logs", highlight: "default" }
+        ],
+        primaryButtonLabel: "View SOC Project Details",
+        primaryButtonAction: "modal",
+        modalContent: {
+          overview: "A hands-on cloud security monitoring lab that mirrors the first steps of a SOC workflow: deploy a system, collect its logs centrally, and query them to find security-relevant events.",
+          architectureDetails: [
+            "Windows Virtual Machine: Deployed in Microsoft Azure as the monitored endpoint.",
+            "Log Analytics Workspace: Configured to collect Windows Security Event Logs from the virtual machine.",
+            "KQL Querying: Queries used to retrieve and examine security events."
+          ],
+          methodology: [
+            "Set up the virtual machine and connected it to a Log Analytics Workspace.",
+            "Collected Windows Security Event Logs and examined them with KQL queries."
+          ],
+          securityControls: [
+            "Centralised collection of Windows Security Event Logs",
+            "Query-based review of security events from the virtual machine"
+          ],
+          outcomes: [
+            "Practical experience with Azure, Log Analytics, and KQL",
+            "Foundation for security monitoring and log analysis workflows"
+          ]
+        },
+        githubUrl: "https://github.com/sohaill27/Azure-SOC-Home-Lab",
+        isGithubPlaceholder: false,
+        repoComingSoon: false,
+        telemetry: {
+          type: "soc",
+          headerText: "AZURE LOG ANALYTICS",
+          modelOrSubnet: "WINDOWS VM // KQL",
+          items: [
+            { label: "Windows Security Event Logs", value: "COLLECTED", statusType: "primary" },
+            { label: "Log Analytics Workspace", value: "CONFIGURED", statusType: "secondary" },
+            { label: "KQL Event Queries", value: "RUN", statusType: "primary" }
+          ]
+        }
+      },
+      {
         id: "phishshield",
         title: "PhishShield – Browser Extension for Phishing Detection",
         period: "Jan 2026 – May 2026",
@@ -700,7 +798,7 @@ export const portfolioData: PortfolioData = {
   },
 
   resumeCallout: {
-    tag: "CURRICULUM VITAE // 2025",
+    tag: "CURRICULUM VITAE // 2026",
     title: "Interested in My Background?",
     description: "Explore my education, technical skills, academic projects, and cybersecurity learning journey.",
     viewUrl: RESUME_VIEW_URL,
