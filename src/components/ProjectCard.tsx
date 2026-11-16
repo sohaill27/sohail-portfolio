@@ -288,6 +288,47 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
       );
     }
 
+    if (telemetry.type === 'soc') {
+      return (
+        <div className="bg-[#090e19]/90 rounded-lg p-5 shadow-inner flex flex-col space-y-3 border border-[#3b4a3d]/40">
+          <div className="flex items-center justify-between font-['JetBrains_Mono'] text-[11px] pb-1 text-[#849584]">
+            <span className="flex items-center gap-1.5 text-[#39ff88]">
+              <Activity className="w-3.5 h-3.5" />
+              {telemetry.headerText}
+            </span>
+            <span className="text-[#bacbb9]">{telemetry.modelOrSubnet}</span>
+          </div>
+
+          <div className="space-y-1.5">
+            {telemetry.items?.map((item, idx) => (
+              <div
+                key={idx}
+                className="bg-[#161b27] px-3 py-2 rounded flex items-center justify-between border border-[#3b4a3d]/25 text-xs"
+              >
+                <div className="flex items-center gap-2">
+                  <span
+                    className={`w-1.5 h-1.5 rounded-full ${
+                      item.statusType === 'secondary' ? 'bg-[#7bd0ff]' : 'bg-[#39ff88]'
+                    }`}
+                  />
+                  <span className="font-['JetBrains_Mono'] text-[#dee2f2]">{item.label}</span>
+                </div>
+                <span
+                  className={`font-['JetBrains_Mono'] text-[11px] px-2 py-0.5 rounded font-semibold ${
+                    item.statusType === 'secondary'
+                      ? 'text-[#7bd0ff] bg-[#7bd0ff]/10'
+                      : 'text-[#39ff88] bg-[#39ff88]/10'
+                  }`}
+                >
+                  {item.value}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+    }
+
     return null;
   };
 
