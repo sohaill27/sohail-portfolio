@@ -7,8 +7,8 @@
  * PLACEHOLDER LINKS: Clearly flagged with `isPlaceholder: true`
  */
 
-export const RESUME_VIEW_URL = "/Sohail_Bagwan_Resume.pdf";
-export const RESUME_DOWNLOAD_URL = "/Sohail_Bagwan_Resume.pdf";
+export const RESUME_VIEW_URL = "https://drive.google.com/file/d/1wzDCC8R-ixReX26nktmJ2pG6jt1-muW5/view?usp=sharing";
+export const RESUME_DOWNLOAD_URL = "https://drive.google.com/uc?export=download&id=1wzDCC8R-ixReX26nktmJ2pG6jt1-muW5";
 
 export const LINKEDIN_URL = "https://www.linkedin.com/in/sohail-bagwan2704";
 export const GITHUB_URL = "https://github.com/sohaill27";
